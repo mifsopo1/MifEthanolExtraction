@@ -1,5 +1,7 @@
 # MifEthanolExtraction
 
+[![CCgather: #9 worldwide, December 2026](https://img.shields.io/badge/CCgather-%239%20worldwide%20%C2%B7%20Dec%202026-7C4DEB?style=flat-square&labelColor=1a1038)](https://ccgather.com/leaderboard?u=mifsopo1)
+
 Adds an ethanol extraction crafting recipe to Drug Dealer Simulator 2.
 
 A mod for **Drug Dealer Simulator 2**, built with the
